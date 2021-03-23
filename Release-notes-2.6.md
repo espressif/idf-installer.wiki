@@ -1,0 +1,1 @@
+* Add support for Eclipse and ESP-IDF plugin
